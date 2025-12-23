@@ -1,0 +1,16 @@
+{
+  "https_midnightlocal": {
+    "unit": 0,
+    "academy": 0,
+    "afsf": 0,
+    "submitted": [
+      "Unit"
+    ],
+    "Unit": 1,
+    "guarded": null
+  },
+  "e": {
+    "guarded": 0,
+    "attended": 0
+  }
+}
